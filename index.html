@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="animations.css"> 
+    <title>Document</title>
+
+<style>
+  body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   Responsive Table Layout
+========================= */
+section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+table {
+  width: 100%;
+  max-width: 1080px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+td {
+  width: 50%;
+  padding: 20px;
+  vertical-align: middle;
+}
+.left img {
+  margin-left: auto;
+}
+
+.right img {
+  margin-right: auto;
+}
+
+/* Center vertical line */
+td.left {
+  border-right: 2px solid black;
+}
+
+
+.text-right {
+  text-align: right;
+}
+
+img {
+  max-width: 100%;
+  width:80px;
+  height: auto;
+  display: block;
+}
+
+/* Center vertical line cell */
+.center-line {
+  width: 4px;
+  background: black;
+  padding: 0;
+}
+
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+
+  td {
+    padding: 15px 10px;
+    font-size: 14px;
+  }
+
+}
+
+</style>
+
+
+</head>
+<body>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+    <h1>Heading<br></h1>
+
+
+
+    <section class="animate slide-up">
+  <h2>Slide Up</h2>
+</section>
+
+<section class="animate slide-left" data-delay="0.3">
+  <h2>Slide Left with Delay</h2>
+</section>
+
+<section class="animate zoom-in" data-duration="1.2">
+  <h2>Zoom In Slower</h2>
+</section>
+
+<section 
+  class="animate rotate" 
+  data-delay="0.2" 
+  data-duration="1" 
+  data-ease="cubic-bezier(0.17,0.67,0.83,0.67)">
+  <h2>Custom Easing</h2>
+</section>
+
+<section>
+  <table class="timeline">
+    <img src="imgtd/agenda.png">
+  <tr>
+    <td class="left">
+      <img style="" class="animate slide-right" src="imgtd/1.png">
+    </td>
+
+    <!-- Center line column -->
+    <td class="center-line" rowspan="8"></td>
+
+    <td class="right animate slide-left">
+      10.00am<br>Welcome
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left text-right animate slide-right">
+      10.00am<br>Welcome
+    </td>
+    <td class="right">
+      <img id="ag" class="animate slide-left" src="imgtd/2.png">
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left">
+      <img id="ag" class="animate slide-right" src="imgtd/3.png">
+    </td>
+    <td class="right animate slide-left">
+      10.00am<br>Welcome
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left text-right animate slide-right">
+      10.00am<br>Welcome
+    </td>
+    <td class="right">
+      <img id="ag" class="animate slide-left" src="imgtd/4.png">
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left">
+      <img id="ag" class="animate slide-right" src="imgtd/5.png">
+    </td>
+    <td class="right animate slide-left">
+      10.00am<br>Welcome
+    </td>
+  </tr>
+
+  <tr>
+    <td class="left text-right animate slide-right">
+      10.00am<br>Welcome
+    </td>
+    <td class="right">
+      <img id="ag" class="animate slide-left" src="imgtd/6.png">
+    </td>
+  </tr>
+</table>
+</section>
+
+
+
+<script src="animations.js"></script>
+</body>
+</html>
